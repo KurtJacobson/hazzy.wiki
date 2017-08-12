@@ -1,1 +1,1 @@
-## Welcome to the hazzy wiki!
+### Welcome to the hazzy wiki!
