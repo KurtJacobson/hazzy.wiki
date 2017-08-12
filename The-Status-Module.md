@@ -1,5 +1,3 @@
-# Status Module
-
 Status.py monitors the linuxcnc.status attributes and emits GObject signals upon a value change. Other python scripts can connect a callback to these signals to get status updates without having to periodically poll the status channel themselves. This is referred to as event-driven programming, and reduces the load on the status channel while making it simpler for python scripts to get status updates form linuxcnc.
 
 ## Syntax
